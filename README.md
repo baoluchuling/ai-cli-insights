@@ -110,4 +110,4 @@ python -m ai_cli_insights also works.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
